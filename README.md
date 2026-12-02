@@ -1,10 +1,10 @@
 # Cross Clipboard beta: tester guide
 
-Thanks for testing. Cross Clipboard sends what you copy to your other devices, end-to-end encrypted. This beta is Android, through Google Play, iPhone and iPad, through TestFlight, and Windows and macOS, as a zip from [the latest release](https://github.com/chungxon/cross-clipboard-release/releases/latest).
+Thanks for testing. Cross Clipboard sends what you copy to your other devices, end-to-end encrypted. The beta runs on Android (Google Play), iPhone and iPad (TestFlight), and Windows and macOS (a zip from [the latest release](https://github.com/chungxon/cross-clipboard-release/releases/latest)).
 
 ![A text, then a photo, copied on a Mac reach an iPhone, an Android phone and a Windows PC, then each feature plays in turn](https://github.com/chungxon/cross-clipboard-release/raw/main/media/demo.gif)
 
-Contact: `lesonlhld@gmail.com`. Bugs and ideas: [open an issue](https://github.com/chungxon/cross-clipboard-release/issues/new/choose).
+Bugs, ideas and questions: see [Feedback](#feedback).
 
 ## Join on Android
 
@@ -54,14 +54,14 @@ To remove it, quit the app, delete the folder, and delete `%APPDATA%\dev.chungxo
 1. Create an account with your email and a password (at least 8 characters), or Continue with Google or Apple, or Email Me a Code. Apple can hide your email: the app still sends the code to the relay address Apple gives it
 2. With email and password, open the link in the confirmation email, then sign in
 3. Set a PIN of at least 6 characters. The PIN makes the key that encrypts your copies. The server never has it, so **a lost PIN cannot be recovered**: Forgot PIN resets it and the synced history is lost
-4. On your other devices, sign in with the same account and PIN. Or choose Sign In with a Device on the new device (a computer shows a QR) and scan it from a phone already signed in (Settings, Link a Device). Turn on Send Encryption Key there, or the new device asks for the PIN
+4. On your other devices, sign in with the same account and PIN. Or choose Sign In with a Device on the new device (a computer shows a QR) and scan it from a phone already signed in: Settings, Connected Devices, Link a Device. On that phone, turn on Send Encryption Key to skip the PIN on the new device
 5. On Android and iOS, allow notifications when asked, to get copies from other devices while the app is closed
-6. Home shows First Steps: add a device, try a copy, then Quick Access on a phone or a picker shortcut on a computer
+6. The main screen shows First Steps: add a device, try a copy, then Quick Access on a phone or a picker shortcut on a computer
 
 ## What to try
 
 - Copy a text or an image on one device, check it shows on the other
-- Settings, Quick Access: Share Without Opening, Pinned Notification, Floating Bubble, Clipboard Keyboard
+- Settings, Quick Access: Pinned Notification, Floating Bubble, Clipboard Keyboard, Share Without Opening
 - The home screen widgets and the Send Clipboard Quick Settings tile
 - Search, pins, details, deleting items, and Settings, Connected Devices
 - Windows: set a Clipboard Picker Shortcut in Settings, Desktop (there is none by default). It opens your history over any app; pick an item and it is pasted there. A left click on the tray icon opens it too, an Alt-click opens the app window
@@ -74,9 +74,9 @@ To remove it, quit the app, delete the folder, and delete `%APPDATA%\dev.chungxo
 - Android lets an app read the clipboard only while it is open. A copy made in another app is sent when you open Cross Clipboard, or right away through Share, the text menu, the tile, the Floating Bubble or the keyboard
 - The Pinned Notification and the widgets get new copies while the app is closed only with Clipboard Notifications on (Settings, Notifications), and only texts. Images and long texts arrive when the app opens
 - A notification for a copy shows its first 100 characters, a password too. To keep them off the lock screen, choose "Hide sensitive content" in the phone's lock screen notification settings
-- Copies from password managers are sent like any other copy. One marked private stays private on your other devices, so most clipboard histories there skip it (Samsung Keyboard does not). A device on an older build skips it
+- Copies from password managers are sent like any other copy. One marked private stays private on your other devices, so most clipboard histories there skip it (Samsung Keyboard does not). A device on an older build does not get it: update every device
 - A short or simple PIN is easier to guess for someone who gets the encrypted data from the server. Use a long one
-- Please do not tap ads just to support the app: AdMob counts such taps as invalid and can turn the ads off
+- Do not tap ads to support the app: AdMob counts such taps as invalid and can turn the ads off
 
 Windows:
 
@@ -107,7 +107,8 @@ The full list for each build is in the release notes on Play, TestFlight and Git
 - The server sees your email, your account and device ids, device names, and when and how big each copy is
 - Crash reports (Android, iOS): when the app crashes, a report with the error's type, where in the code it happened, the phone model and the system version goes to Firebase Crashlytics. It never holds your copies. Reports are deleted after 90 days
 - Usage counts and timings (Android, iOS): which features are used (a sign-in method, a copy sent and whether it was text or an image, a second device, the first copy received, a setting changed) and how long some steps take go to Firebase, never what you copied. Turn it off in Settings, About, Share Usage Data
-- Ads (Android, iOS): the app shows Google AdMob ads, a banner on Home and a few in the history list. On iOS it asks first whether apps may track you; without it the ads are not personalized. AdMob gets the advertising ID, the IP address and the ads you see and tap, never your copies or your email. In the EEA and the UK the app asks first; change it in Settings, About, Ad Privacy
+- Ads (Android, iOS): the app shows Google AdMob ads, a banner on the main screen and a few in the history list. AdMob gets the advertising ID, the IP address and the ads you see and tap, never your copies or your email
+- Ad choices: on iOS the app asks whether apps may track you; without it the ads are not personalized. In the EEA and the UK it asks for consent; change it in Settings, About, Ad Privacy
 - Windows and macOS send no crash reports, no usage counts and show no ads
 - Privacy policy: `https://crossclipboard.chungxon.dev/privacy`
 - Delete your account and its data: Settings, Account & Security, Delete Account, or `https://crossclipboard.chungxon.dev/delete-account`
@@ -116,7 +117,7 @@ The full list for each build is in the release notes on Play, TestFlight and Git
 
 Copies not arriving? Settings, Sync, Check Sync shows what stops sync on this device, with a button to fix it.
 
-[Open an issue](https://github.com/chungxon/cross-clipboard-release/issues/new/choose) (a GitHub account is needed), or email `lesonlhld@gmail.com`. In the app, Settings, About, Contact Support opens it with the version, the device and the sync settings filled in, never what you copied. Issues are public. Please say:
+[Open an issue](https://github.com/chungxon/cross-clipboard-release/issues/new/choose) (a GitHub account is needed), or email `lesonlhld@gmail.com`. In the app, Settings, About, Contact Support offers a feedback form (no account needed), an email or an issue, with the version, the device and the sync settings filled in, never what you copied. Issues are public. Include:
 
 - what you did, what you expected, what happened
 - the device model and its system version (Android, iOS, macOS), or the Windows version (run `winver`)
@@ -131,4 +132,6 @@ Play and TestFlight update the app like any other. To get a fix sooner, open the
 
 To get an email for each new build, Watch [the release repo](https://github.com/chungxon/cross-clipboard-release) on GitHub: Custom, Releases.
 
-On macOS, quit the app and replace it in Applications with the one from the new zip. On Windows nothing updates by itself: download the new zip from Releases, quit the app from the tray, replace the folder's files with the new ones, and open it again. The history and the key stay, as they are kept in `%APPDATA%`. On both, the app looks for a new build when it opens and once a day: Settings, About then shows Update Available with the version. That row, or Check for Updates, opens Releases.
+Windows and macOS do not update by themselves. Download the new zip from Releases. On macOS, quit the app and replace it in Applications. On Windows, quit the app from the tray, replace the folder's files and open it again. The history and the key stay, as they are kept in `%APPDATA%`.
+
+The desktop app looks for a new build when it opens and once a day. Settings, About then shows the new version under Version: click it to open Releases.
