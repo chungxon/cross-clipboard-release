@@ -110,6 +110,7 @@ The full list for each build is in the release notes on Play, TestFlight and Git
 - Ads (Android, iOS): the app shows Google AdMob ads, a banner on the main screen and a few in the history list. AdMob gets the advertising ID, the IP address and the ads you see and tap, never your copies or your email
 - Ad choices: on iOS the app asks whether apps may track you; without it the ads are not personalized. In the EEA and the UK it asks for consent; change it in Settings, About, Ad Privacy
 - Windows and macOS send no crash reports, no usage counts and show no ads
+- Pro (Android, iOS), by the month or the year: no ads, more devices and more synced history. The Mac and Windows apps show the plan; buy it on a phone
 - Privacy policy: `https://crossclipboard.chungxon.dev/privacy`
 - Delete your account and its data: Settings, Account & Security, Delete Account, or `https://crossclipboard.chungxon.dev/delete-account`
 
