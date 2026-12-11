@@ -1,40 +1,25 @@
-# Cross Clipboard beta: tester guide
+# Cross Clipboard: install guide
 
-Thanks for testing. Cross Clipboard sends what you copy to your other devices, end-to-end encrypted. The beta runs on Android (Google Play), iPhone and iPad (TestFlight), and Windows and macOS (a zip from [the latest release](https://github.com/chungxon/cross-clipboard-release/releases/latest)).
+Cross Clipboard sends what you copy to your other devices, end-to-end encrypted. It runs on Android ([Google Play](https://play.google.com/store/apps/details?id=dev.chungxon.crossclipboard)), iPhone and iPad ([App Store](https://apps.apple.com/app/id6836214599)), and Windows and macOS (a zip from [the latest release](https://github.com/chungxon/cross-clipboard-release/releases/latest)).
 
 ![A text, then a photo, copied on a Mac reach an iPhone, an Android phone and a Windows PC, then each feature plays in turn](https://github.com/chungxon/cross-clipboard-release/raw/main/media/demo.gif)
 
 Bugs, ideas and questions: see [Feedback](#feedback).
 
-## Join on Android
+## Install on Android
 
-1. Join the Google Group [test-it-together](https://groups.google.com/g/test-it-together) with the Google account your phone uses for Play
-2. Open the [opt-in link](https://play.google.com/apps/testing/dev.chungxon.crossclipboard), on the phone or in a browser signed in to that account, and tap "Become a tester"
-3. Install Cross Clipboard from the Play link on that page. It may take a few minutes to show up after you join
-4. Please stay in the test for at least 14 days: Google lets the app go public only after 12 testers stayed that long
+Android 7 or later. Install [Cross Clipboard from Google Play](https://play.google.com/store/apps/details?id=dev.chungxon.crossclipboard).
 
-To leave, open the opt-in link again and tap "Leave the program", then uninstall.
+## Install on iPhone or iPad
 
-## Join on iPhone or iPad
-
-iOS 15 or later.
-
-1. Open [the TestFlight link](https://testflight.apple.com/join/mKMy2upy) on the iPhone or iPad
-2. Install TestFlight from the App Store if it asks, then tap "Accept" and "Install"
-3. TestFlight builds stop working after 90 days: install the newer build when TestFlight offers it
-
-To leave, open TestFlight, Cross Clipboard, "Stop Testing", then delete the app.
+iOS 15 or later. Install [Cross Clipboard from the App Store](https://apps.apple.com/app/id6836214599).
 
 ## Install on macOS
 
 macOS 12 or later.
 
 1. Download `Cross-Clipboard-<version>-macos-universal.zip` from [the latest release](https://github.com/chungxon/cross-clipboard-release/releases/latest), for Apple silicon and Intel Macs. Unzip it and move `Cross Clipboard.app` to Applications
-2. Open it. macOS says it cannot verify the app: click Done. Then either:
-   - In Terminal, run `xattr -dr com.apple.quarantine "/Applications/Cross Clipboard.app"` and open the app again
-   - Or System Settings, Privacy & Security, scroll down, Open Anyway, and enter your Mac password. On macOS 14 or earlier, a right-click on the app, Open, also works
-
-   Do this again for each new zip
+2. Open it. macOS asks whether to open an app downloaded from the internet: click Open. The app is notarized by Apple since `1.1.1`
 3. Closing the window, or `Cmd+Q`, keeps the app running in the menu bar. Quit it from the menu bar icon's menu
 
 To remove it, quit the app and move it to the Trash.
@@ -99,7 +84,7 @@ macOS:
 - Notifications only while the app runs (it stays in the menu bar). Copies sent while it is quit show in the history when it opens
 - It does not update itself: download the new zip from Releases
 
-The full list for each build is in the release notes on Play, TestFlight and GitHub.
+The full list for each build is in the release notes on Google Play, the App Store and GitHub.
 
 ## Privacy
 
@@ -111,6 +96,7 @@ The full list for each build is in the release notes on Play, TestFlight and Git
 - Ad choices: on iOS the app asks whether apps may track you; without it the ads are not personalized. In the EEA and the UK it asks for consent; change it in Settings, About, Ad Privacy
 - Windows and macOS send no crash reports, no usage counts and show no ads
 - Pro (Android, iOS), by the month or the year: no ads, more devices and more synced history. The Mac and Windows apps show the plan; buy it on a phone
+- Self-Host, paid once: your encrypted copies go to a Supabase project of your own, with no ads and up to 10 devices. Buy it on a phone, set it up in Settings, Sync, Server
 - Privacy policy: `https://crossclipboard.chungxon.dev/privacy`
 - Delete your account and its data: Settings, Account & Security, Delete Account, or `https://crossclipboard.chungxon.dev/delete-account`
 
@@ -129,7 +115,7 @@ Never post or send your PIN, passwords or private copies.
 
 ## Updates
 
-Play and TestFlight update the app like any other. To get a fix sooner, open the app's page in Play and tap Update. The release notes say when an update matters, for example when an older version stops syncing.
+Google Play and the App Store update the app like any other. To get a fix sooner, open the app's page in the store and tap Update. The release notes say when an update matters, for example when an older version stops syncing.
 
 To get an email for each new build, Watch [the release repo](https://github.com/chungxon/cross-clipboard-release) on GitHub: Custom, Releases.
 
