@@ -1,6 +1,6 @@
 # Cross Clipboard: install guide
 
-Cross Clipboard sends what you copy to your other devices, end-to-end encrypted. It runs on Android ([Google Play](https://play.google.com/store/apps/details?id=dev.chungxon.crossclipboard)), iPhone and iPad ([App Store](https://apps.apple.com/app/id6836214599)), and Windows and macOS (a zip from [the latest release](https://github.com/chungxon/cross-clipboard-release/releases/latest)).
+Cross Clipboard sends what you copy to your other devices, end-to-end encrypted. It runs on Android ([Google Play](https://play.google.com/store/apps/details?id=dev.chungxon.crossclipboard)), iPhone and iPad ([App Store](https://apps.apple.com/app/id6836214599)), Windows and macOS (a zip from [the latest release](https://github.com/chungxon/cross-clipboard-release/releases/latest)), and Edge (an extension from [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/cross-clipboard/blbccmggdbcgnihbmphefnpgjgdeiaeg)).
 
 ![A text, then a photo, copied on a Mac reach an iPhone, an Android phone and a Windows PC, then each feature plays in turn](https://github.com/chungxon/cross-clipboard-release/raw/main/media/demo.gif)
 
@@ -33,6 +33,10 @@ Windows 10 or 11, 64-bit.
 3. Closing the window keeps the app running in the system tray (the up arrow next to the clock). Quit it from the tray icon's menu
 
 To remove it, quit the app, delete the folder, and delete `%APPDATA%\dev.chungxon\Cross Clipboard`, where it keeps its history and key.
+
+## Install in a browser
+
+For a computer without the app. Add [Cross Clipboard from Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/cross-clipboard/blbccmggdbcgnihbmphefnpgjgdeiaeg). Firefox comes soon, Chrome later. See [the guide](https://crossclipboard.chungxon.dev/docs/start/browser).
 
 ## First run
 
