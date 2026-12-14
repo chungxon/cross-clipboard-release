@@ -100,7 +100,7 @@ The full list for each build is in the release notes on Google Play, the App Sto
 - Ad choices: on iOS the app asks whether apps may track you; without it the ads are not personalized. In the EEA and the UK it asks for consent; change it in Settings, About, Ad Privacy
 - Windows and macOS send no crash reports, no usage counts and show no ads
 - Pro (Android, iOS), by the month or the year: no ads, more devices and more synced history. The Mac and Windows apps show the plan; buy it on a phone
-- Self-Host, paid once: your encrypted copies go to a Supabase project of your own, with no ads and up to 10 devices. Buy it on a phone, set it up in Settings, Sync, Server
+- Self-Host, paid once: your encrypted copies go to a Supabase project of your own, with no ads and no device limit. Buy it on a phone, set it up in Settings, Sync, Server
 - Privacy policy: `https://crossclipboard.chungxon.dev/privacy`
 - Delete your account and its data: Settings, Account & Security, Delete Account, or `https://crossclipboard.chungxon.dev/delete-account`
 
