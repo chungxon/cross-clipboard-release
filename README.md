@@ -1,6 +1,6 @@
 # Cross Clipboard: install guide
 
-Cross Clipboard sends what you copy to your other devices, end-to-end encrypted. It runs on Android ([Google Play](https://play.google.com/store/apps/details?id=dev.chungxon.crossclipboard)), iPhone and iPad ([App Store](https://apps.apple.com/app/id6836214599)), Windows and macOS (a zip from [the latest release](https://github.com/chungxon/cross-clipboard-release/releases/latest)), and Edge (an extension from [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/cross-clipboard/blbccmggdbcgnihbmphefnpgjgdeiaeg)).
+Cross Clipboard sends what you copy to your other devices, end-to-end encrypted. It runs on Android ([Google Play](https://play.google.com/store/apps/details?id=dev.chungxon.crossclipboard)), iPhone and iPad ([App Store](https://apps.apple.com/app/id6836214599)), Windows, macOS and Linux (a download from [the latest release](https://github.com/chungxon/cross-clipboard-release/releases/latest)), and Edge (an extension from [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/cross-clipboard/blbccmggdbcgnihbmphefnpgjgdeiaeg)).
 
 ![A text, then a photo, copied on a Mac reach an iPhone, an Android phone and a Windows PC, then each feature plays in turn](https://github.com/chungxon/cross-clipboard-release/raw/main/media/demo.gif)
 
@@ -33,6 +33,16 @@ Windows 10 or 11, 64-bit.
 3. Closing the window keeps the app running in the system tray (the up arrow next to the clock). Quit it from the tray icon's menu
 
 To remove it, quit the app, delete the folder, and delete `%APPDATA%\dev.chungxon\Cross Clipboard`, where it keeps its history and key.
+
+## Install on Linux
+
+64-bit (x86_64), with a desktop as recent as Ubuntu 22.04 or Debian 12. New on Linux: tell us what does not work.
+
+1. Ubuntu, Debian and others with apt: download `Cross-Clipboard-<version>-linux-amd64.deb` from [the latest release](https://github.com/chungxon/cross-clipboard-release/releases/latest) and install it with `sudo apt install ./Cross-Clipboard-<version>-linux-amd64.deb`. Open Cross Clipboard from the apps menu
+2. Other distributions: extract `Cross-Clipboard-<version>-linux-x64.zip` to a folder where it can stay, install GTK 3 and libsecret if missing, and run `./cross_clipboard` there
+3. The key is kept in the system keyring (GNOME Keyring, KDE Wallet). On KDE Plasma and Ubuntu's GNOME, closing the window keeps the app in the tray; on a desktop with no tray it quits the app
+
+To remove it: `sudo apt remove cross-clipboard` (or delete the zip's folder), and delete `~/.local/share/dev.chungxon.crossclipboard`, where it keeps its history.
 
 ## Install in a browser
 
@@ -76,6 +86,13 @@ Windows:
 - An image with transparency loses it
 - With Open at Login, the window may flash for a moment when Windows starts
 
+Linux:
+
+- New, and tried only on test machines so far: a problem you see may be the first report
+- Under Wayland the app sees the clipboard only while its window has focus: a copy made in another app is sent when you come back to Cross Clipboard, and only the latest one
+- No clipboard picker, no shortcut and no notifications yet
+- On GNOME without the AppIndicator extension there is no tray icon, so closing the window quits the app
+
 iOS:
 
 - iOS asks "Allow Paste" each time the app reads a copy made in another app, so copies are sent by hand by default. To stop the prompt, Settings, Sync, Paste Without Asking opens the app's page in iOS Settings: set Paste from Other Apps to Allow
@@ -98,8 +115,8 @@ The full list for each build is in the release notes on Google Play, the App Sto
 - Usage counts and timings (Android, iOS): which features are used (a sign-in method, a copy sent and whether it was text or an image, a second device, the first copy received, a setting changed) and how long some steps take go to Firebase, never what you copied. Turn it off in Settings, About, Share Usage Data
 - Ads (Android, iOS): the app shows Google AdMob ads, a banner on the main screen and a few in the history list. AdMob gets the advertising ID, the IP address and the ads you see and tap, never your copies or your email
 - Ad choices: on iOS the app asks whether apps may track you; without it the ads are not personalized. In the EEA and the UK it asks for consent; change it in Settings, About, Ad Privacy
-- Windows and macOS send no crash reports, no usage counts and show no ads
-- Pro (Android, iOS), by the month or the year: no ads, more devices and more synced history. The Mac and Windows apps show the plan; buy it on a phone
+- Windows, macOS and Linux send no crash reports, no usage counts and show no ads
+- Pro (Android, iOS), by the month or the year: no ads, more devices and more synced history. The Mac, Windows and Linux apps show the plan; buy it on a phone
 - Self-Host, paid once: your encrypted copies go to a Supabase project of your own, with no ads and no device limit. Buy it on a phone, set it up in Settings, Sync, Server
 - Privacy policy: `https://crossclipboard.chungxon.dev/privacy`
 - Delete your account and its data: Settings, Account & Security, Delete Account, or `https://crossclipboard.chungxon.dev/delete-account`
@@ -111,7 +128,7 @@ Copies not arriving? Settings, Sync, Check Sync shows what stops sync on this de
 [Open an issue](https://github.com/chungxon/cross-clipboard-release/issues/new/choose) (a GitHub account is needed), or email `lesonlhld@gmail.com`. In the app, Settings, About, Contact Support offers a feedback form (no account needed), an email or an issue, with the version, the device and the sync settings filled in, never what you copied. Issues are public. Include:
 
 - what you did, what you expected, what happened
-- the device model and its system version (Android, iOS, macOS), or the Windows version (run `winver`)
+- the device model and its system version (Android, iOS, macOS), or the Windows version (run `winver`), or the Linux distribution and desktop (GNOME or KDE, X11 or Wayland)
 - the app version (Settings, About)
 - a screenshot or screen recording if you can
 
@@ -123,6 +140,6 @@ Google Play and the App Store update the app like any other. To get a fix sooner
 
 To get an email for each new build, Watch [the release repo](https://github.com/chungxon/cross-clipboard-release) on GitHub: Custom, Releases.
 
-Windows and macOS do not update by themselves. Download the new zip from Releases. On macOS, quit the app and replace it in Applications. On Windows, quit the app from the tray, replace the folder's files and open it again. The history and the key stay, as they are kept in `%APPDATA%`.
+Windows, macOS and Linux do not update by themselves. Download the new zip from Releases. On macOS, quit the app and replace it in Applications. On Windows, quit the app from the tray, replace the folder's files and open it again. The history and the key stay, as they are kept in `%APPDATA%`. On Linux, install the new `.deb` with the same command, or replace the zip's files.
 
 The desktop app looks for a new build when it opens and once a day. Settings, About then shows the new version under Version: click it to open Releases.
