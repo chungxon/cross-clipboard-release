@@ -24,6 +24,8 @@ macOS 12 or later.
 
 To remove it, quit the app and move it to the Trash.
 
+Or with [Homebrew](https://brew.sh): `brew install --cask chungxon/tap/cross-clipboard`, then `brew upgrade --cask cross-clipboard` for each update. If the app is already there from the zip, quit it and add `--force` to the install command: your history stays.
+
 ## Install on Windows
 
 Windows 10 or 11, 64-bit.
@@ -133,8 +135,6 @@ Copies not arriving? Settings, Sync, Check Sync shows what stops sync on this de
 - a screenshot or screen recording if you can
 
 Never post or send your PIN, passwords or private copies.
-
-Found a security problem? Report it privately, not in an issue: see [SECURITY.md](SECURITY.md).
 
 ## Updates
 
