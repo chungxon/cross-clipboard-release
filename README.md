@@ -136,6 +136,8 @@ Copies not arriving? Settings, Sync, Check Sync shows what stops sync on this de
 
 Never post or send your PIN, passwords or private copies.
 
+Found a security problem? Report it privately, not in an issue: see [SECURITY.md](https://github.com/chungxon/cross-clipboard-release/blob/main/SECURITY.md).
+
 ## Updates
 
 Google Play and the App Store update the app like any other. To get a fix sooner, open the app's page in the store and tap Update. The release notes say when an update matters, for example when an older version stops syncing.
