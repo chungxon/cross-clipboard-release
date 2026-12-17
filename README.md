@@ -1,6 +1,6 @@
 # Cross Clipboard: install guide
 
-Cross Clipboard sends what you copy to your other devices, end-to-end encrypted. It runs on Android ([Google Play](https://play.google.com/store/apps/details?id=dev.chungxon.crossclipboard)), iPhone and iPad ([App Store](https://apps.apple.com/app/id6836214599)), Windows, macOS and Linux (a download from [the latest release](https://github.com/chungxon/cross-clipboard-release/releases/latest)), and Edge (an extension from [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/cross-clipboard/blbccmggdbcgnihbmphefnpgjgdeiaeg)).
+Cross Clipboard sends what you copy to your other devices, end-to-end encrypted. It runs on Android ([Google Play](https://play.google.com/store/apps/details?id=dev.chungxon.crossclipboard)), iPhone and iPad ([App Store](https://apps.apple.com/app/id6836214599)), Windows, macOS and Linux (a download from [the latest release](https://github.com/chungxon/cross-clipboard-release/releases/latest)), and in Edge and Firefox (an extension from [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/cross-clipboard/blbccmggdbcgnihbmphefnpgjgdeiaeg) or [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/cross-clipboard/)).
 
 ![A text, then a photo, copied on a Mac reach an iPhone, an Android phone and a Windows PC, then each feature plays in turn](https://github.com/chungxon/cross-clipboard-release/raw/main/media/demo.gif)
 
@@ -48,7 +48,7 @@ To remove it: `sudo apt remove cross-clipboard` (or delete the zip's folder), an
 
 ## Install in a browser
 
-For a computer without the app. Add [Cross Clipboard from Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/cross-clipboard/blbccmggdbcgnihbmphefnpgjgdeiaeg). Firefox comes soon, Chrome later. See [the guide](https://crossclipboard.chungxon.dev/docs/start/browser).
+For a computer without the app. Add Cross Clipboard from [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/cross-clipboard/blbccmggdbcgnihbmphefnpgjgdeiaeg) or [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/cross-clipboard/). Chrome comes later. See [the guide](https://crossclipboard.chungxon.dev/docs/start/browser).
 
 ## First run
 
