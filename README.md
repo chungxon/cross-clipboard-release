@@ -4,7 +4,7 @@ Cross Clipboard sends what you copy to your other devices, end-to-end encrypted.
 
 ![A text, then a photo, copied on a Mac reach an iPhone, an Android phone and a Windows PC, then each feature plays in turn](https://github.com/chungxon/cross-clipboard-release/raw/main/media/demo.gif)
 
-Bugs, ideas and questions: see [Feedback](#feedback).
+Bugs, ideas and questions: see [Feedback](#feedback). What changed in each version: [the changelog](CHANGELOG.md).
 
 ## Install on Android
 
