@@ -1,6 +1,6 @@
 # Cross Clipboard: install guide
 
-Cross Clipboard sends what you copy to your other devices, end-to-end encrypted. It runs on Android ([Google Play](https://play.google.com/store/apps/details?id=dev.chungxon.crossclipboard)), iPhone and iPad ([App Store](https://apps.apple.com/app/id6836214599)), Windows, macOS and Linux (a download from [the latest release](https://github.com/chungxon/cross-clipboard-release/releases/latest)), and in Edge and Firefox (an extension from [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/cross-clipboard/blbccmggdbcgnihbmphefnpgjgdeiaeg) or [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/cross-clipboard/)).
+Cross Clipboard sends what you copy to your other devices, end-to-end encrypted. It runs on Android ([Google Play](https://play.google.com/store/apps/details?id=dev.chungxon.crossclipboard)), iPhone and iPad ([App Store](https://apps.apple.com/app/id6836214599)), Windows ([Microsoft Store](https://apps.microsoft.com/detail/9PB94DW7VZ9C), or a download), macOS and Linux (a download from [the latest release](https://github.com/chungxon/cross-clipboard-release/releases/latest)), and in Edge and Firefox (an extension from [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/cross-clipboard/blbccmggdbcgnihbmphefnpgjgdeiaeg) or [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/cross-clipboard/)).
 
 ![A text, then a photo, copied on a Mac reach an iPhone, an Android phone and a Windows PC, then each feature plays in turn](https://github.com/chungxon/cross-clipboard-release/raw/main/media/demo.gif)
 
@@ -30,11 +30,15 @@ Or with [Homebrew](https://brew.sh): `brew install --cask chungxon/tap/cross-cli
 
 Windows 10 or 11, 64-bit.
 
+Get [Cross Clipboard: Sync & Paste](https://apps.microsoft.com/detail/9PB94DW7VZ9C) from the Microsoft Store, then open it from Start. The Store updates it.
+
+Without the Store (a PC with no Store, or a build before the Store has it):
+
 1. Download `Cross-Clipboard-<version>-windows-x64.zip` from [the latest release](https://github.com/chungxon/cross-clipboard-release/releases/latest). Right-click it, Extract All, to a folder where it can stay, for example in Documents. Open at Login starts the app from there
 2. Open `cross_clipboard.exe` in the extracted folder. The app is not signed, so Windows SmartScreen warns about it: click "More info", then "Run anyway"
 3. Closing the window keeps the app running in the system tray (the up arrow next to the clock). Quit it from the tray icon's menu
 
-To remove it, quit the app, delete the folder, and delete `%APPDATA%\dev.chungxon\Cross Clipboard`, where it keeps its history and key.
+To remove the Store app, right-click it in Start, Uninstall. To remove the zip, quit the app, delete the folder, and delete `%APPDATA%\dev.chungxon\Cross Clipboard`, where it keeps its history and key.
 
 ## Install on Linux
 
@@ -144,6 +148,6 @@ Google Play and the App Store update the app like any other. To get a fix sooner
 
 To get an email for each new build, Watch [the release repo](https://github.com/chungxon/cross-clipboard-release) on GitHub: Custom, Releases.
 
-Windows, macOS and Linux do not update by themselves. Download the new zip from Releases. On macOS, quit the app and replace it in Applications. On Windows, quit the app from the tray, replace the folder's files and open it again. The history and the key stay, as they are kept in `%APPDATA%`. On Linux, install the new `.deb` with the same command, or replace the zip's files.
+The Microsoft Store app updates by itself. The zips and the `.deb` do not: download the new one from Releases. On macOS, quit the app and replace it in Applications. On Windows, quit the app from the tray, replace the folder's files and open it again. The history and the key stay, as they are kept in `%APPDATA%`. On Linux, install the new `.deb` with the same command, or replace the zip's files.
 
-The desktop app looks for a new build when it opens and once a day. Settings, About then shows the new version under Version: click it to open Releases.
+The desktop app (not the Store app) looks for a new build when it opens and once a day. Settings, About then shows the new version under Version: click it to open Releases.
