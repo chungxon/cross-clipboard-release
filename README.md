@@ -52,7 +52,7 @@ To remove it: `sudo apt remove cross-clipboard` (or delete the zip's folder), an
 
 ## Install in a browser
 
-For a computer without the app. Add Cross Clipboard from [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/cross-clipboard/blbccmggdbcgnihbmphefnpgjgdeiaeg) or [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/cross-clipboard/). Chrome comes later. See [the guide](https://crossclipboard.chungxon.dev/docs/start/browser).
+For a computer without the app. Add Cross Clipboard from [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/cross-clipboard/blbccmggdbcgnihbmphefnpgjgdeiaeg) or [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/cross-clipboard/). Chrome comes later. See [the guide](https://crossclipboard.com/docs/start/browser).
 
 ## First run
 
@@ -124,8 +124,8 @@ The full list for each build is in the release notes on Google Play, the App Sto
 - Windows, macOS and Linux send no crash reports, no usage counts and show no ads
 - Pro (Android, iOS), by the month or the year: no ads, more devices and more synced history. The Mac, Windows and Linux apps show the plan; buy it on a phone
 - Self-Host, paid once: your encrypted copies go to a Supabase project of your own, with no ads and no device limit. Buy it on a phone, set it up in Settings, Sync, Server
-- Privacy policy: `https://crossclipboard.chungxon.dev/privacy`
-- Delete your account and its data: Settings, Account & Security, Delete Account, or `https://crossclipboard.chungxon.dev/delete-account`
+- Privacy policy: `https://crossclipboard.com/privacy`
+- Delete your account and its data: Settings, Account & Security, Delete Account, or `https://crossclipboard.com/delete-account`
 
 ## Feedback
 
