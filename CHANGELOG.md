@@ -2,6 +2,28 @@
 
 What changed in each version of Cross Clipboard, on every device. Phones update from [Google Play](https://play.google.com/store/apps/details?id=dev.chungxon.crossclipboard) and [the App Store](https://apps.apple.com/app/id6836214599), Windows from [the Microsoft Store](https://apps.microsoft.com/detail/9PB94DW7VZ9C), Mac, Linux and the Windows zip from [the latest release](https://github.com/chungxon/cross-clipboard-release/releases/latest).
 
+## 1.1.6 (2026-12-28)
+
+### New
+
+- Formatted text between Mac and Windows: bold, links, lists and tables are kept, and pasted where the app takes them
+- Quick picker (Mac and Windows): `Shift+Return` pastes plain text. Plain Text by Default (Settings, Desktop) makes that the default
+- Paste as Text shortcut (Mac and Windows): pastes without formatting in any app. Set it in Settings, Desktop
+- Edit a saved text from the history and send it as a new copy
+- Skip Private Copies (Settings, Sync, off by default): a copy its app marked private, as password managers do, is not sent or saved
+- Android: share up to 10 images to the app at once
+- Your own Supabase: run the script again (Copy Script) to sync formatting
+
+### Changed
+
+- Home on a phone shows the first 3 pinned items, then Show All
+- Notifications and widgets show "Private copy" instead of a copy marked private, such as a password. Copy still works
+
+### Fixed
+
+- Android: opening the app no longer replaces what you just copied with an older copy from another device
+- Mac: opening a second copy of the app brings up the one already running
+
 ## 1.1.5 (2026-12-20)
 
 ### New
